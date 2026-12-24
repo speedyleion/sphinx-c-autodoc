@@ -915,7 +915,7 @@ dev = [
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "ruff", specifier = "==0.17.6" },
     { name = "sphinxcontrib-autoprogram", specifier = "==0.1.9" },
-    { name = "tox", specifier = "==4.67.16" },
+    { name = "tox", specifier = "==4.68.1" },
     { name = "tox-uv", specifier = "==1.37.9" },
     { name = "ty", specifier = "==0.0.110" },
     { name = "types-docutils", specifier = "==0.23.0.20261122" },
@@ -1000,7 +1000,7 @@ wheels = [
 
 [[package]]
 name = "tox"
-version = "4.67.16"
+version = "4.68.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -1015,9 +1015,9 @@ dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ee/da/21b91a62f39b4a9f1a3dca15563d255143b1127416107c445ea9ebcc1289/tox-4.67.16.tar.gz", hash = "sha256:5aebaa21a648bb4c129724a2e7aeb4ce951f0d93a37f8709b630719fd5b78ab5", size = 479533, upload-time = "2026-11-23T21:05:28.349Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cc/4e/f7c381b5cfea8c10954f971e33381aac4dc4b9a69580ca2092a119a11032/tox-4.68.1.tar.gz", hash = "sha256:13fdda9847c19f4a2fce6f9157e04616d5769873a4199ce32c3f0e08982d8913", size = 537319, upload-time = "2026-12-09T16:08:15.725Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/98/b3c2fa23a231fed77f6257df4b39291333b4b3bc3d7864f8591057aa544f/tox-4.67.16-py3-none-any.whl", hash = "sha256:daae3d97a74096cc4f18399dc09dd2bb767470336e02a0de3232a4d7bb546baa", size = 381081, upload-time = "2026-11-23T21:05:26.855Z" },
+    { url = "https://files.pythonhosted.org/packages/91/04/cded3920877fcf1b6bcaf098be47eb603b0c51458a6222ed351f50b75a82/tox-4.68.1-py3-none-any.whl", hash = "sha256:df8d4ab0321517aae209d1de3713c1e5052812c44d7fbd34af3b1ea23b86a638", size = 404906, upload-time = "2026-12-09T16:08:13.867Z" },
 ]
 
 [[package]]
